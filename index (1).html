@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hasibul Hoque Galib | CSE Student &amp; Aspiring Software Developer</title>
+<meta name="claude:search" content="Personal developer portfolio of Hasibul Hoque Galib, a Computer Science and Engineering student. A dark navy one-page site with skills, projects with detail popups, education and a contact form.">
+<meta name="description" content="Portfolio of Hasibul Hoque Galib, CSE student at Premier University, Chittagong. Software development, AI and machine learning.">
+<meta property="og:title" content="Hasibul Hoque Galib | Developer Portfolio">
+<meta property="og:description" content="CSE student and aspiring software developer.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%234f7cff'/><text x='16' y='22' font-size='16' text-anchor='middle' fill='white'>G</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f19;--card:#121a2a;--line:#22304a;--text:#f8fafc;--mute:#94a3b8;--blue:#4f7cff;--violet:#a78bfa;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.2}
+a{color:var(--violet);text-decoration:none}
+.wrap{width:min(1060px,100% - 40px);margin:auto}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap}
+.logo{font:700 20px Poppins,sans-serif;color:var(--text)}
+#menu{display:flex;gap:24px;list-style:none;align-items:center}
+#menu a{color:var(--mute);font-size:14px}
+#menu a:hover,#menu a.on{color:var(--text);text-decoration:underline 2px var(--blue);text-underline-offset:8px}
+#burger{display:none}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-size:28px;margin-bottom:28px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center}
+h1{font-size:clamp(38px,6.5vw,68px);margin-bottom:12px}
+.role{font:600 clamp(18px,3vw,24px) Poppins,sans-serif;color:var(--violet);min-height:1.6em}
+.mute{color:var(--mute);max-width:62ch}
+.photo{aspect-ratio:4/5;width:100%;max-width:320px;justify-self:center;border-radius:160px 160px 16px 16px;border:1px solid var(--blue);background:var(--card);display:grid;place-items:center;font:700 64px Poppins,sans-serif;color:var(--blue);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid var(--line);color:var(--text);background:none;font:600 14px Inter,sans-serif;cursor:pointer}
+.btn:hover{border-color:var(--violet)}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#07102b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--blue);transform:translateY(-3px)}
+.card h3{font-size:18px;margin-bottom:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags span{font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:6px}
+.thumb{height:130px;border-radius:8px;background:var(--bg);display:grid;place-items:center;margin-bottom:16px}
+.thumb svg{width:90px;fill:none;stroke:var(--violet);stroke-width:2}
+.time{border-left:2px solid var(--blue);padding-left:24px}
+dialog{margin:auto;width:min(600px,100% - 32px);max-height:85%;background:var(--card);color:var(--text);border:1px solid var(--blue);border-radius:12px;padding:28px}
+dialog::backdrop{background:#000b}
+dialog h4{margin-top:16px}
+form{display:grid;gap:14px;max-width:560px}
+label{font-size:14px;display:grid;gap:6px}
+input,textarea{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:11px;color:var(--text);font:inherit}
+footer{padding:32px 0;color:var(--mute);font-size:14px}
+:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.hide{opacity:0;transform:translateY(16px)}
+.wrap{transition:opacity .5s,transform .5s}
+[hidden]{display:none!important}
+@media(max-width:820px){
+#burger{display:block}
+#menu{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:12px;padding:12px 0}
+#menu.open{display:flex}
+.hero{grid-template-columns:1fr}
+section{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="logo" href="#home">Galib</a>
+<button class="btn" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+<ul id="menu">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#experience">Experience</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li>
+</ul></nav></header>
+<main>
+<section id="home"><div class="wrap hero">
+<div>
+<h1>Hasibul Hoque Galib</h1>
+<p class="role" id="role">Computer Science Student</p>
+<p class="mute">I study Computer Science and Engineering at Premier University, Chittagong, and I’m interested in building software that uses machine learning to solve practical problems.</p>
+<div class="row"><a class="btn main" href="#projects">View projects</a><a class="btn" id="cv" download hidden>Download CV</a></div>
+<div class="row social"></div>
+</div>
+<div class="photo" id="photo">HG</div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<p class="mute">I’m a Computer Science and Engineering student at Premier University, Chittagong (43rd batch, section A). My interests are software development, artificial intelligence and machine learning. I like learning by building, and my project ideas range from fish species classification and malicious website detection to a car driving game made with Pygame. My goal is to become a software developer who writes clear, reliable code and understands the problem before solving it. I’m looking to strengthen my fundamentals, gain practical experience through internships and teamwork, and keep improving with every project.</p>
+</div></section>
+
+<section id="skills"><div class="wrap"><h2>Technical skills</h2><div class="grid" id="skillList"></div></div></section>
+
+<section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid" id="projectList"></div></div></section>
+
+<section id="education"><div class="wrap"><h2>Education</h2>
+<div class="time"><h3>Computer Science and Engineering</h3><p>Premier University, Chittagong</p><p class="mute">43rd batch, section A. Currently in the 7th semester.</p></div>
+</div></section>
+
+<section id="experience"><div class="wrap"><h2>Experience and research</h2>
+<div class="time"><h3>Academic and personal projects</h3><p class="mute">Exploring machine learning for classification and web security, and game programming in Python.</p></div>
+</div></section>
+
+<section id="achievements"><div class="wrap"><h2>Certifications and achievements</h2><div class="grid" id="awardList"></div></div></section>
+
+<section id="contact"><div class="wrap"><h2>Contact</h2>
+<form id="form">
+<label>Name<input name="name" required></label>
+<label>Email<input name="email" type="email" required></label>
+<label>Subject<input name="subject" required></label>
+<label>Message<textarea name="message" rows="5" required minlength="10"></textarea></label>
+<input name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+<button class="btn main">Send message</button>
+<p id="status" role="status"></p>
+</form>
+<div class="row social"></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Hasibul Hoque Galib. <a href="#home">Back to top</a><div class="row social"></div></div></footer>
+<dialog id="modal"><div id="detail"></div><form method="dialog" class="row"><button class="btn">Close</button></form></dialog>
+
+<script>
+/* ===== EDIT YOUR INFORMATION HERE ===== */
+const ME = {
+  email: "",      // "you@example.com"
+  github: "https://github.com/Galib1020",
+  linkedin: "",
+  leetcode: "",
+  cv: "",         // "resume.pdf"
+  photo: "",      // "photo.webp"
+  formspree: "",  // "https://formspree.io/f/xxxx"
+  awards: []      // {title:"", by:"", link:""}
+};
+const SKILLS = {
+  "Programming": ["Python","C","C++","Java"],
+  "Web": ["HTML","CSS","JavaScript"],
+  "AI and machine learning": ["Scikit-learn","Pandas","NumPy"],
+  "Tools": ["Git","GitHub","VS Code"]
+};
+const PROJECTS = [
+ {title:"Fish Species Classification",short:"A machine learning project to identify fish species.",tags:["Machine learning","Classification"],
+  problem:"Identifying species by hand takes time and subject knowledge.",goal:"Train a model that predicts the species of a fish from input data.",github:"",demo:"",
+  icon:"<path d='M5 30q20-25 50 0-30 25-50 0zm50 0 20-15v30z'/><circle cx='18' cy='27' r='2'/>"},
+ {title:"Malicious Website Detection",short:"Detecting unsafe websites with machine learning.",tags:["Machine learning","Web security"],
+  problem:"Harmful websites can steal information or spread malware.",goal:"Classify a website as safe or malicious from its features.",github:"",demo:"",
+  icon:"<path d='M40 5 65 15v18Q60 50 40 57 20 50 15 33V15zM28 30l9 9 16-17'/>"},
+ {title:"Pygame Car Driving Game",short:"A 2D driving game built in Python.",tags:["Python","Pygame"],
+  problem:"Practice game logic, user input and collision handling.",goal:"Build a playable car game with responsive controls.",github:"",demo:"",
+  icon:"<path d='M10 40V30l10-3 10-12h22l10 12 10 3v10zM30 27h32'/><circle cx='25' cy='42' r='7'/><circle cx='58' cy='42' r='7'/>"}
+];
+
+const $=s=>document.querySelector(s);
+const tags=a=>`<div class="tags">${a.map(t=>`<span>${t}</span>`).join("")}</div>`;
+const link=(u,t)=>u?`<a class="btn" href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`:"";
+$("#skillList").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${k}</h3>${tags(v)}</div>`).join("");
+$("#projectList").innerHTML=PROJECTS.map((p,i)=>`<article class="card"><div class="thumb"><svg viewBox="0 0 80 60" aria-hidden="true">${p.icon}</svg></div><h3>${p.title}</h3><p class="mute">${p.short}</p>${tags(p.tags)}<div class="row"><button class="btn" data-i="${i}">View details</button>${link(p.github,"GitHub")}${link(p.demo,"Live demo")}</div></article>`).join("");
+$("#projectList").onclick=e=>{const p=PROJECTS[e.target.dataset.i];if(!p)return;
+  $("#detail").innerHTML=`<h3>${p.title}</h3><p class="mute">${p.short}</p><h4>Problem</h4><p>${p.problem}</p><h4>Objective</h4><p>${p.goal}</p><h4>Technologies</h4>${tags(p.tags)}<div class="row">${link(p.github,"GitHub")}${link(p.demo,"Live demo")}</div>`;
+  $("#modal").showModal()};
+
+const social=link(ME.github,"GitHub")+link(ME.linkedin,"LinkedIn")+link(ME.leetcode,"LeetCode")+(ME.email?`<a class="btn" href="mailto:${ME.email}">Email</a>`:"");
+document.querySelectorAll(".social").forEach(e=>e.innerHTML=social);
+if(ME.cv){$("#cv").href=ME.cv;$("#cv").hidden=false}
+if(ME.photo)$("#photo").innerHTML=`<img src="${ME.photo}" alt="Portrait of Hasibul Hoque Galib">`;
+if(ME.awards.length)$("#awardList").innerHTML=ME.awards.map(a=>`<div class="card"><h3>${a.title}</h3><p class="mute">${a.by}</p>${link(a.link,"View certificate")}</div>`).join("");
+else{$("#achievements").hidden=true;$('a[href="#achievements"]').parentElement.hidden=true}
+$("#year").textContent=new Date().getFullYear();
+
+$("#form").onsubmit=async e=>{e.preventDefault();const f=e.target,d=new FormData(f),s=$("#status");
+  if(ME.formspree){s.textContent="Sending…";
+    try{const r=await fetch(ME.formspree,{method:"POST",body:d,headers:{Accept:"application/json"}});
+      if(!r.ok)throw 0;f.reset();s.textContent="Message sent."}
+    catch{s.textContent="Message not sent. Please try again."}}
+  else if(ME.email){location.href=`mailto:${ME.email}?subject=${encodeURIComponent(d.get("subject"))}&body=${encodeURIComponent(d.get("message")+"\n\n"+d.get("name")+" ("+d.get("email")+")")}`;s.textContent="Opening your email app…"}
+  else s.textContent="This form is not connected yet, so your message was not sent."};
+
+$("#burger").onclick=()=>$("#burger").setAttribute("aria-expanded",$("#menu").classList.toggle("open"));
+$("#menu").onclick=e=>{if(e.target.tagName=="A"){$("#menu").classList.remove("open");$("#burger").setAttribute("aria-expanded",false)}};
+
+const roles=["Computer Science Student","Aspiring Software Developer","AI & Machine Learning Enthusiast"];
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+  let r=0,n=0,dir=1;
+  (function type(){n+=dir;$("#role").textContent=roles[r].slice(0,n)||"\u00a0";let wait=dir>0?70:35;
+    if(n==roles[r].length){dir=-1;wait=1800}else if(n==0){dir=1;r=(r+1)%roles.length}
+    setTimeout(type,wait)})();
+  const show=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove("hide");show.unobserve(e.target)}}));
+  document.querySelectorAll("section:not(#home)>.wrap").forEach(el=>{el.classList.add("hide");show.observe(el)});
+}
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)document.querySelectorAll("#menu a").forEach(a=>a.classList.toggle("on",a.hash=="#"+e.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("section").forEach(s=>spy.observe(s));
+</script>
+</body>
+</html>
