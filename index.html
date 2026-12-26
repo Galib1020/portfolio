@@ -88,7 +88,7 @@ section{padding:56px 0}}
 
 <section id="about"><div class="wrap">
 <h2>About me</h2>
-<p class="mute">I’m a Computer Science and Engineering student at Premier University, Chittagong (43rd batch, section A). My interests are software development, artificial intelligence and machine learning. I like learning by building, and my project ideas range from fish species classification and malicious website detection to a car driving game made with Pygame. My goal is to become a software developer who writes clear, reliable code and understands the problem before solving it. I’m looking to strengthen my fundamentals, gain practical experience through internships and teamwork, and keep improving with every project.</p>
+<p class="mute">I’m a Computer Science and Engineering student at Premier University, Chittagong. My interests are software development, artificial intelligence and machine learning. I like learning by building, and my project ideas range from fish species classification and malicious website detection to a car driving game made with Pygame. My goal is to become a software developer who writes clear, reliable code and understands the problem before solving it. I’m looking to strengthen my fundamentals, gain practical experience through internships and teamwork, and keep improving with every project.</p>
 </div></section>
 
 <section id="skills"><div class="wrap"><h2>Technical skills</h2><div class="grid" id="skillList"></div></div></section>
@@ -96,7 +96,7 @@ section{padding:56px 0}}
 <section id="projects"><div class="wrap"><h2>Projects</h2><div class="grid" id="projectList"></div></div></section>
 
 <section id="education"><div class="wrap"><h2>Education</h2>
-<div class="time"><h3>Computer Science and Engineering</h3><p>Premier University, Chittagong</p><p class="mute">43rd batch, section A. Currently in the 7th semester.</p></div>
+<div class="time"><h3>Computer Science and Engineering</h3><p>Premier University, Chittagong</p><p class="mute">CSE student.</p></div>
 </div></section>
 
 <section id="experience"><div class="wrap"><h2>Experience and research</h2>
@@ -124,19 +124,19 @@ section{padding:56px 0}}
 <script>
 /* ===== EDIT YOUR INFORMATION HERE ===== */
 const ME = {
-  email: "",      // "you@example.com"
+  email: "hasibulhoquegalibhhg@gmail.com",
   github: "https://github.com/Galib1020",
   linkedin: "",
   leetcode: "",
   cv: "",         // "resume.pdf"
-  photo: "",      // "photo.webp"
+  photo: "photo.jpg",
   formspree: "",  // "https://formspree.io/f/xxxx"
   awards: []      // {title:"", by:"", link:""}
 };
 const SKILLS = {
-  "Programming": ["Python","C","C++","Java"],
+  "Programming": ["Python","Java","JavaScript","C","C++"],
   "Web": ["HTML","CSS","JavaScript"],
-  "AI and machine learning": ["Scikit-learn","Pandas","NumPy"],
+  "AI and data science": ["Artificial intelligence","Machine learning","Deep learning","Data science"],
   "Tools": ["Git","GitHub","VS Code"]
 };
 const PROJECTS = [
@@ -163,7 +163,7 @@ $("#projectList").onclick=e=>{const p=PROJECTS[e.target.dataset.i];if(!p)return;
 const social=link(ME.github,"GitHub")+link(ME.linkedin,"LinkedIn")+link(ME.leetcode,"LeetCode")+(ME.email?`<a class="btn" href="mailto:${ME.email}">Email</a>`:"");
 document.querySelectorAll(".social").forEach(e=>e.innerHTML=social);
 if(ME.cv){$("#cv").href=ME.cv;$("#cv").hidden=false}
-if(ME.photo)$("#photo").innerHTML=`<img src="${ME.photo}" alt="Portrait of Hasibul Hoque Galib">`;
+if(ME.photo)$("#photo").innerHTML=`<img src="${ME.photo}" onerror="this.parentNode.textContent='HG'" alt="Portrait of Hasibul Hoque Galib">`;
 if(ME.awards.length)$("#awardList").innerHTML=ME.awards.map(a=>`<div class="card"><h3>${a.title}</h3><p class="mute">${a.by}</p>${link(a.link,"View certificate")}</div>`).join("");
 else{$("#achievements").hidden=true;$('a[href="#achievements"]').parentElement.hidden=true}
 $("#year").textContent=new Date().getFullYear();
