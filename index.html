@@ -140,6 +140,10 @@ const SKILLS = {
   "Tools": ["Git","GitHub","VS Code"]
 };
 const PROJECTS = [
+ {title:"House Price Prediction",short:"Predicting house prices with the California Housing dataset. Random Forest reached an R² of 0.805.",tags:["Python","Pandas","NumPy","Scikit-learn","Matplotlib","Seaborn"],
+  problem:"Predict the price of a house from data in the California Housing dataset.",goal:"Start with a Linear Regression baseline, improve it with Random Forest, study feature importance and check for overfitting.",
+  result:"Linear Regression: MAE 0.533, RMSE 0.746, R² 0.576. Random Forest: MAE 0.328, RMSE 0.505, R² 0.805.",github:"https://github.com/Galib1020/house-price-prediction",demo:"",
+  icon:"<path d='M10 30 40 8l30 22M18 27v28h44V27M33 55V38h14v17'/>"},
  {title:"Fish Species Classification",short:"A machine learning project to identify fish species.",tags:["Machine learning","Classification"],
   problem:"Identifying species by hand takes time and subject knowledge.",goal:"Train a model that predicts the species of a fish from input data.",github:"",demo:"",
   icon:"<path d='M5 30q20-25 50 0-30 25-50 0zm50 0 20-15v30z'/><circle cx='18' cy='27' r='2'/>"},
@@ -157,7 +161,7 @@ const link=(u,t)=>u?`<a class="btn" href="${u}" target="_blank" rel="noopener no
 $("#skillList").innerHTML=Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${k}</h3>${tags(v)}</div>`).join("");
 $("#projectList").innerHTML=PROJECTS.map((p,i)=>`<article class="card"><div class="thumb"><svg viewBox="0 0 80 60" aria-hidden="true">${p.icon}</svg></div><h3>${p.title}</h3><p class="mute">${p.short}</p>${tags(p.tags)}<div class="row"><button class="btn" data-i="${i}">View details</button>${link(p.github,"GitHub")}${link(p.demo,"Live demo")}</div></article>`).join("");
 $("#projectList").onclick=e=>{const p=PROJECTS[e.target.dataset.i];if(!p)return;
-  $("#detail").innerHTML=`<h3>${p.title}</h3><p class="mute">${p.short}</p><h4>Problem</h4><p>${p.problem}</p><h4>Objective</h4><p>${p.goal}</p><h4>Technologies</h4>${tags(p.tags)}<div class="row">${link(p.github,"GitHub")}${link(p.demo,"Live demo")}</div>`;
+  $("#detail").innerHTML=`<h3>${p.title}</h3><p class="mute">${p.short}</p><h4>Problem</h4><p>${p.problem}</p><h4>Objective</h4><p>${p.goal}</p>${p.result?`<h4>Results</h4><p>${p.result}</p>`:""}<h4>Technologies</h4>${tags(p.tags)}<div class="row">${link(p.github,"GitHub")}${link(p.demo,"Live demo")}</div>`;
   $("#modal").showModal()};
 
 const social=link(ME.github,"GitHub")+link(ME.linkedin,"LinkedIn")+link(ME.leetcode,"LeetCode")+(ME.email?`<a class="btn" href="mailto:${ME.email}">Email</a>`:"");
