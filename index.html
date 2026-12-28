@@ -65,9 +65,48 @@ footer{padding:32px 0;color:var(--mute);font-size:14px}
 .hero{grid-template-columns:1fr}
 section{padding:56px 0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:root{color-scheme:dark;--bg:#070a16;--card:#141b33;--line:#2c3763;--text:#f8fafc;--mute:#b6c2dd;--blue:#5b85ff;--violet:#c4a7ff}
+body{background:radial-gradient(circle at 90% 0,#ec489940,transparent 38%),radial-gradient(circle at 0 30%,#06b6d438,transparent 38%),radial-gradient(circle at 70% 90%,#7c3aed40,transparent 40%),var(--bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 90px 120px,#ffffffb0,transparent),radial-gradient(2px 2px at 160px 60px,#67e8f9,transparent),radial-gradient(1px 1px at 130px 190px,#fff,transparent),radial-gradient(2px 2px at 50px 160px,#f9a8d4,transparent),radial-gradient(1.5px 1.5px at 210px 150px,#fde68a,transparent);background-size:230px 230px;animation:twinkle 4s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.4}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){body::after{animation:none}}
+.grid .card:nth-child(4n+1){border-color:#5b85ff;background:linear-gradient(150deg,#1c2a63,#141b33)}
+.grid .card:nth-child(4n+2){border-color:#22d3ee;background:linear-gradient(150deg,#0d3a4d,#141b33)}
+.grid .card:nth-child(4n+3){border-color:#f472b6;background:linear-gradient(150deg,#47183a,#141b33)}
+.grid .card:nth-child(4n){border-color:#fbbf24;background:linear-gradient(150deg,#453012,#141b33)}
+h1{background:linear-gradient(90deg,var(--blue),var(--violet),#db2777);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:6px}
+h2::after{content:"";display:block;width:56px;height:5px;margin-top:10px;border-radius:5px;background:linear-gradient(90deg,var(--blue),#ec4899)}
+.btn{border-radius:99px}
+.btn.main{border:0;color:#fff;background:linear-gradient(90deg,#3d55f5,#8b2fe0,#c81e6a);box-shadow:0 8px 22px #7c3aed55}
+.card{border-radius:18px;box-shadow:0 10px 30px #3d55f514}
+.card:hover{transform:translateY(-7px);box-shadow:0 18px 40px #7c3aed38}
+.tags span{background:#7c3aed14;border-color:#7c3aed40;border-radius:99px}
+.photo{border:5px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(160deg,#06b6d4,#7c3aed,#ec4899) border-box;box-shadow:0 20px 60px #7c3aed55}
+.thumb{background:linear-gradient(135deg,#3d55f5,#8b5cf6)}
+.card:nth-child(2) .thumb{background:linear-gradient(135deg,#0e7490,#06b6d4)}
+.card:nth-child(3) .thumb{background:linear-gradient(135deg,#c81e6a,#f97316)}
+.thumb svg{stroke:#fff}
+.space{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;opacity:.6}
+.space div,.space span{position:absolute;left:72%;top:50%;width:var(--d);height:var(--d);margin:calc(var(--d) / -2);border-radius:50%}
+.space span{--d:70px;background:radial-gradient(circle,#fff7ae,#fbbf24 45%,#f97316);box-shadow:0 0 60px 18px #f9731680}
+.space div{border:1px solid #93a8ff55;animation:orbit var(--t) linear infinite}
+.space div::after{content:"";position:absolute;width:var(--p);height:var(--p);left:calc(50% - var(--p) / 2);top:calc(var(--p) / -2);border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,var(--c) 45%,#111a3a)}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@media(max-width:820px){.space div,.space span{left:50%}}
+@media(prefers-reduced-motion:reduce){.space div{animation:none}}
 </style>
 </head>
 <body>
+<div class="space" aria-hidden="true"><span></span>
+<div style="--d:150px;--p:10px;--c:#cbd5e1;--t:9s"></div>
+<div style="--d:230px;--p:16px;--c:#fbbf24;--t:15s"></div>
+<div style="--d:320px;--p:18px;--c:#38bdf8;--t:22s"></div>
+<div style="--d:420px;--p:14px;--c:#f87171;--t:31s"></div>
+<div style="--d:570px;--p:38px;--c:#d6a06a;--t:48s"></div>
+<div style="--d:720px;--p:30px;--c:#fde68a;--t:65s"></div>
+<div style="--d:860px;--p:22px;--c:#67e8f9;--t:85s"></div>
+<div style="--d:1000px;--p:22px;--c:#6366f1;--t:110s"></div>
+</div>
 <header><nav class="wrap">
 <a class="logo" href="#home">Galib</a>
 <button class="btn" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
